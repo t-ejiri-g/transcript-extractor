@@ -2,6 +2,7 @@ const manifest = require('../manifest.json');
 
 const expectedHostMatches = [
   'https://teams.microsoft.com/*',
+  'https://teams.cloud.microsoft/*',
   'https://*.sharepoint.com/*',
   'https://drive.google.com/*'
 ];

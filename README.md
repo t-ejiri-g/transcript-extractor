@@ -60,6 +60,7 @@ npm test
 この拡張機能は、対象ページで字幕・トランスクリプト関連の通信やDOMを読み取るため、以下のHTTPSホスト権限を使います。
 
 - `https://teams.microsoft.com/*`
+- `https://teams.cloud.microsoft/*`
 - `https://*.sharepoint.com/*`
 - `https://drive.google.com/*`
 

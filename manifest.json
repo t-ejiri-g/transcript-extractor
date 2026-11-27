@@ -6,6 +6,7 @@
   "permissions": ["storage"],
   "host_permissions": [
     "https://teams.microsoft.com/*",
+    "https://teams.cloud.microsoft/*",
     "https://*.sharepoint.com/*",
     "https://drive.google.com/*"
   ],
@@ -16,6 +17,7 @@
     {
       "matches": [
         "https://teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
         "https://*.sharepoint.com/*",
         "https://drive.google.com/*"
       ],
@@ -27,6 +29,7 @@
     {
       "matches": [
         "https://teams.microsoft.com/*",
+        "https://teams.cloud.microsoft/*",
         "https://*.sharepoint.com/*",
         "https://drive.google.com/*"
       ],
